@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Kei Iligan · Web Developer & UI Designer</title>
+    <meta
+      name="description"
+      content="Portfolio of Chylle Nakeisha “Kei” Iligan, a BSIT student at Asia Pacific College who designs and builds accessible websites with React."
+    />
+    <meta name="theme-color" content="#0a0a0a" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+
+    <!-- Runs before React loads, so the page never flashes the wrong theme. -->
+    <script>
+      try {
+        const saved = localStorage.getItem("kei-theme");
+        document.documentElement.dataset.theme =
+          saved === "light" ? "light" : "dark";
+      } catch {
+        document.documentElement.dataset.theme = "dark";
+      }
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
