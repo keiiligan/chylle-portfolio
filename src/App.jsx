@@ -2,6 +2,7 @@ import { useState } from "react";
 import Navbar from "./components/Navbar";
 import Hero from "./components/Hero";
 import SkillsMarquee from "./components/SkillsMarquee";
+import About from "./components/About";
 
 function App() {
   const [isDark, setIsDark] = useState(false);
@@ -18,8 +19,9 @@ function App() {
       <main>
         <Hero />
         <SkillsMarquee />
+        <About />
         {}
-        <div className="h-[60vh]" />
+        <div className="h-[40vh]" />
       </main>
     </>
   );

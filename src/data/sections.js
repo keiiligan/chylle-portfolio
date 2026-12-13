@@ -16,6 +16,14 @@ export const sections = {
     },
     intro:
       "A quick look at who I am, where I study, and the tools I reach for.",
+    tiles: {
+      bio: "// Who I am",
+      school: "// Studying at",
+      toolkit: "// Toolkit",
+      toolkitTitle: "What I build with",
+      location: "// Based in",
+      currently: "// Currently",
+    },
   },
   projects: {
     label: "02 — Selected work",
