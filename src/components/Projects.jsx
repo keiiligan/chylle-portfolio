@@ -1,4 +1,4 @@
-import { useState } from "react";
+import { useMemo, useState } from "react";
 import { projects, projectCategories } from "../data/projects";
 import { sections } from "../data/sections";
 import FeaturedProject from "./FeaturedProject";
@@ -19,7 +19,22 @@ function Projects({ onOpenDetails = () => {} }) {
   const [activeCategory, setActiveCategory] = useState("All");
   const [query, setQuery] = useState("");
 
-  const visibleProjects = projects;
+  const visibleProjects = useMemo(() => {
+    const search = query.trim().toLowerCase();
+
+    return projects.filter((project) => {
+      const matchesCategory =
+        activeCategory === "All" || project.category === activeCategory;
+
+      const searchableText = [project.title, ...project.tech]
+        .join(" ")
+        .toLowerCase();
+      const matchesSearch = searchableText.includes(search);
+
+      return matchesCategory && matchesSearch;
+    });
+  }, [activeCategory, query]);
+
   const featured = visibleProjects.find((project) => project.featured);
   const others = visibleProjects.filter((project) => !project.featured);
 

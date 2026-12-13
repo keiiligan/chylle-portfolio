@@ -37,6 +37,11 @@ export const sections = {
     codeLabel: "View code on GitHub",
     detailsLabel: "View details",
     screenshotAlt: "Screenshot of",
+    modal: {
+      closeLabel: "Close project details",
+      techLabel: "// Tech used",
+      codeButton: "View code",
+    },
   },
   contact: {
     label: "03 — Contact",
@@ -44,8 +49,28 @@ export const sections = {
     text: "Have a project, a question, or just want to say hi? My inbox is always open.",
     successMessage:
       "Thanks! Your email app should open with your message ready to send.",
+    form: {
+      nameLabel: "Name",
+      namePlaceholder: "Your name",
+      emailLabel: "Email",
+      emailPlaceholder: "you@example.com",
+      messageLabel: "Message",
+      messagePlaceholder: "Tell me about your project…",
+      submitLabel: "Send message",
+      subjectPrefix: "Portfolio message from",
+      fallbackText: "No email app opened? Write to me directly at",
+      errors: {
+        nameRequired: "Please enter your name.",
+        emailRequired: "Please enter your email.",
+        emailInvalid: "That email doesn’t look right. Try name@example.com.",
+        messageRequired: "Please write a message.",
+        messageTooShort: "Please write at least 10 characters.",
+      },
+    },
   },
   footer: {
     credit: "Designed in Figma · Built with React, Vite & Tailwind CSS",
+    navLabel: "Footer",
+    backToTop: "Back to top",
   },
 };

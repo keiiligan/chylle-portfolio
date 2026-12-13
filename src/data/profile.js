@@ -7,7 +7,7 @@ export const profile = {
   nickname: "Kei",
   role: "IT Student — Front-End & UI/UX",
   tagline: "Designing calm interfaces and building them, one leap at a time.",
-  bio: "Based in Parañaque, I'm a 2nd-year BSIT student at Asia Pacific College who designs in Figma and builds in React. I like turning messy ideas into interfaces that feel calm and obvious, whether that means teaching sign language or helping you pick tonight's movie.",
+  bio: "Based in Parañaque, I'm a 2nd-year BSIT student at Asia Pacific College who designs in Figma and builds in React. I like turning messy ideas into websites, whether that means teaching sign language or helping you pick tonight's movie.",
   location: "Parañaque, PH",
   locationDetail: "Philippines · UTC+8",
   school: {
