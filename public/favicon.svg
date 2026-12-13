@@ -1,3 +1,8 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 13" shape-rendering="crispEdges">
-  <path fill="#4ADE80" d="M2 0h4v1H2zM10 0h4v1H10zM1 1h6v1H1zM9 1h6v1H9zM1 2h2v1H1zM5 2h2v1H5zM9 2h2v1H9zM13 2h2v1H13zM1 3h2v1H1zM5 3h6v1H5zM13 3h2v1H13zM0 4h16v1H0zM0 5h16v1H0zM0 6h16v1H0zM0 7h2v1H0zM3 7h10v1H3zM14 7h2v1H14zM0 8h3v1H0zM13 8h3v1H13zM0 9h16v1H0zM1 10h14v1H1zM2 11h12v1H2zM1 12h3v1H1zM6 12h4v1H6zM12 12h3v1H12z"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 40 40">
+  <ellipse cx="20" cy="25" rx="17" ry="12" fill="#2F6B4F"/>
+  <circle cx="12" cy="14" r="6.5" fill="#2F6B4F"/>
+  <circle cx="28" cy="14" r="6.5" fill="#2F6B4F"/>
+  <circle cx="12" cy="13.5" r="2.6" fill="#F6F4EC"/>
+  <circle cx="28" cy="13.5" r="2.6" fill="#F6F4EC"/>
+  <path d="M14 27q6 4.5 12 0" fill="none" stroke="#F6F4EC" stroke-width="2.2" stroke-linecap="round"/>
 </svg>

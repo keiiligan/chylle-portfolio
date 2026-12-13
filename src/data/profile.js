@@ -1,44 +1,26 @@
-import keiPhoto from "../assets/kei.jpg";
+import portrait from "../assets/kei-cutout.webp";
 
 export const profile = {
-  fullName: "Chylle Nakeisha Iligan",
+  firstName: "Chylle",
+  middleName: "Nakeisha",
+  lastName: "Iligan",
   nickname: "Kei",
-  displayName: "Chylle Iligan",
-  introName: "Chylle Nakeisha Iligan",
-  role: "Student at Asia Pacific College",
-  school: "Asia Pacific College",
-  section: "BSIT 251",
-  email: "cciligan@student.apc.edu.ph",
-  photo: keiPhoto,
-  tagline:
-    "I design and build accessible, responsive websites, from sign-language lessons to camera-powered gesture practice.",
-
-  aboutHeading: "Designing for people first, then making it work in code.",
-  bio: "Hi! I'm Chylle Nakeisha Iligan, but everyone calls me Kei. I'm a BSIT student at Asia Pacific College who enjoys the space where design meets code. UI/UX in bootcamp taught me to start with real users; WebProg taught me to turn ideas into HTML, CSS and JavaScript. Now I build with React.",
-
-  facts: [
-    { label: "School", value: "Asia Pacific College" },
-    { label: "Program", value: "BS Information Technology" },
-    { label: "Section", value: "BSIT 251" },
-    { label: "Focus", value: "Focusing on Cloud Computing more" },
-    { label: "Currently", value: "Learning React, routing and hooks" },
-    {
-      label: "Off-screen",
-      value: "Sketching, watching films, and listening to music",
-    },
-  ],
-
-  card: {
-    title: "Kei Iligan",
-    level: 13,
-    type: "BSIT Student",
-    edition: "APC · BSIT 251",
-    serial: "KEI-251 · 1st Edition",
-    flavor:
-      "A BSIT student at Asia Pacific College who designs and builds accessible websites, from sign-language lessons to camera-powered gesture practice.",
-    stats: [
-      { label: "CSS", value: 2500 },
-      { label: "JS", value: 2100 },
-    ],
+  role: "IT Student — Front-End & UI/UX",
+  tagline: "Designing calm interfaces and building them, one leap at a time.",
+  bio: "Based in Parañaque, I'm a 2nd-year BSIT student at Asia Pacific College who designs in Figma and builds in React. I like turning messy ideas into interfaces that feel calm and obvious, whether that means teaching sign language or helping you pick tonight's movie.",
+  location: "Parañaque, PH",
+  locationDetail: "Philippines · UTC+8",
+  school: {
+    short: "APC",
+    name: "Asia Pacific College",
+    program: "BSIT",
+    year: "2nd year",
   },
+  currently: "Building this portfolio with React, Vite & Tailwind CSS.",
+  email: "chylleiligan13@gmail.com",
+  githubUsername: "keiiligan",
+  portrait,
+  portraitAlt: "Chylle Nakeisha Iligan smiling, wearing a graduation toga",
 };
+
+export const fullName = `${profile.firstName} ${profile.middleName} ${profile.lastName}`;

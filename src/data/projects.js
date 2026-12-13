@@ -1,112 +1,69 @@
+import jellyAidImage from "../assets/projects/jelly-aid.webp";
+
 export const projects = [
   {
     id: "jelly-aid",
-    title: "Jelly-Aid",
-    course: "UI/UX, Emerging Tech, Programming",
-    meta: "UI/UX, Emerging Tech, Programming · Team project",
-    featured: true,
-    image: null,
-    summary:
-      "A sign-language learning website we rebuilt in React. Course tabs with live search, sign-up forms with validation, quizzes that unlock levels, and a camera page that recognizes hand gestures.",
-    tags: ["React", "Vite", "Tailwind", "MediaPipe", "Team"],
-    categories: ["react", "team"],
+    title: "Jelly-aid",
+    description:
+      "A sign language learning website, designed in my UI/UX class and rebuilt with React, Vite and Tailwind CSS.",
+    details:
+      "A sign language learning website. I designed it in Figma for my USERDES class, then rebuilt it with React, Vite and Tailwind CSS for WebProg, turning a static prototype into a working, responsive site.",
+    category: "School",
+    course: "USERDES + WEBPROG",
+    tech: ["React", "Vite", "Tailwind CSS"],
     liveUrl: "https://keiiligan.github.io/jelly-aid/",
-    codeUrl: "https://github.com/keiiligan/jelly-aid",
-    role: "Programmer",
-    team: "Del Rosario, Iligan, Manrique, and Perono",
-    caseStudy: {
-      problem:
-        "Sign language is hard to practice alone. Videos show you the signs, but they can't tell you whether your own hand shape is right.",
-      process:
-        "We started from user research in UI/UX, mapped the flows, then rebuilt the site in React + Vite + Tailwind: course tabs with live search, validated sign-up forms, and quizzes that unlock the next level.",
-      teamwork:
-        "Kei — I mainly worked on the Camera page, implementing the MediaPipe hand tracking functionality.",
-      challenge:
-        "Recognizing hand gestures in real time, right in the browser, with MediaPipe hand landmarks. It was hard to learn sign language all by yourself without any lessons or practice cameras, so we figured out that we could build an application wherein you can practice sign language by yourself and get feedback on your hand gestures.",
-    },
+    repoUrl: "https://github.com/keiiligan/jelly-aid",
+    image: jellyAidImage,
+    featured: true,
   },
   {
-    id: "webprog-exercises",
-    title: "WebProg Exercises",
+    id: "toy-story-blog",
+    title: "Toy Story Blog",
+    description:
+      "A fan blog about the toys of Toy Story, from Woody and Buzz to Jessie, Mr. Potato Head and the rest of Andy's room.",
+    details:
+      "A fan blog for my WebProg class about the toys of Toy Story: Woody, Buzz, Jessie, Mr. Potato Head and the rest of Andy's room. Built with plain HTML, CSS and JavaScript.",
+    category: "School",
     course: "WEBPROG",
-    meta: "WEBPROG · Solo · Coursework",
-    featured: false,
+    tech: ["HTML", "CSS", "JavaScript"],
+    liveUrl: "https://keiiligan.github.io/Toys-Story-Blog/",
+    repoUrl: "https://github.com/keiiligan/Toys-Story-Blog",
     image: null,
-    summary:
-      "HTML, CSS and JavaScript exercises from my Web Programming class, from layouts to DOM events.",
-    tags: ["HTML", "CSS", "JavaScript"],
-    categories: ["html"],
-    liveUrl: null,
-    codeUrl: "https://github.com/keiiligan/WEBPROG",
-    role: "Solo",
-    team: "Just me",
-    caseStudy: {
-      problem:
-        "Learn the building blocks of the web by hand, before using any framework.",
-      process:
-        "Weekly exercises: semantic HTML first, then CSS layout (Flexbox and Grid), then JavaScript for interactivity. My own versions live in the WEPROG_KEI repo.",
-      teamwork:
-        "Solo coursework, reviewed by my instructor. [TODO: Kei — any peer reviews?]",
-      challenge:
-        "[TODO: Kei — the exercise that took the longest, and what finally made it click.]",
-    },
+    featured: false,
   },
   {
-    id: "webprog-project",
-    title: "WebProg Project",
-    course: "WEBPROG",
-    meta: "WEBPROG · Final project",
+    id: "outsync",
+    title: "OutSync",
+    description:
+      "A team tracker that shows who's working on what in our OutSystems project, so no task falls through the cracks.",
+    details:
+      "I built this to help my RPA System team organize who is working on which part of our OutSystems project. Plain HTML, CSS and JavaScript.",
+    category: "Personal",
+    course: "RPA TEAM TOOL",
+    tech: ["HTML", "CSS", "JavaScript"],
+    liveUrl: "https://keiiligan.github.io/OutSync/",
+    repoUrl: "https://github.com/keiiligan/OutSync",
+    image: null,
     featured: false,
-    image: null, // TODO: Kei — optional screenshot (see the jelly-aid comment)
-    summary:
-      "A multi-page website that pulls my WebProg lessons together into one complete project. [TODO: Kei — one line on what it does.]",
-    tags: ["HTML", "CSS", "JavaScript"],
-    categories: ["html"],
-    liveUrl: null,
-    codeUrl: "https://github.com/keiiligan/WEBPROJECT",
-    role: "[TODO: Kei — your role]",
-    team: "[TODO: Kei — solo or team?]",
-    caseStudy: {
-      problem: "[TODO: Kei — what the site is for and who it helps.]",
-      process:
-        "Planned the pages and layout first, then built them with semantic HTML, responsive CSS and vanilla JavaScript.",
-      teamwork:
-        "[TODO: Kei — how you worked with others, or how you planned it solo.]",
-      challenge:
-        "[TODO: Kei — the hardest bug or layout and how you fixed it.]",
-    },
   },
   {
-    id: "it251-react-demo",
-    title: "IT251 React Demo",
-    course: "IT251",
-    meta: "IT251 · Class demo",
+    id: "watchlist",
+    title: "Watchlist",
+    description:
+      "One place to find movies and series worth watching, instead of scrolling through Netflix, Prime, HBO and Disney+ one by one.",
+    details:
+      "Instead of scrolling through Prime, HBO, Netflix or Disney+, you can find movies or series you would enjoy in one place. A personal project in HTML, CSS and JavaScript.",
+    category: "Personal",
+    course: "PERSONAL",
+    tech: ["HTML", "CSS", "JavaScript"],
+    liveUrl: "https://keiiligan.github.io/watchlist/",
+    repoUrl: "https://github.com/keiiligan/watchlist",
+    image: null,
     featured: false,
-    image: null, // TODO: Kei — optional screenshot (see the jelly-aid comment)
-    summary:
-      "A small React app that practices components, props, state and rendering lists with .map().",
-    tags: ["React", "Vite", "JavaScript"],
-    categories: ["react"],
-    liveUrl: null,
-    codeUrl: "https://github.com/keiiligan/IT251-React-Demo",
-    role: "Solo",
-    team: "Just me",
-    caseStudy: {
-      problem: "Move from plain JavaScript to thinking in components.",
-      process:
-        "Split the UI into small components, passed data down with props, and used useState for interactive parts.",
-      teamwork:
-        "Class demo. [TODO: Kei — anything you presented or got feedback on.]",
-      challenge:
-        "[TODO: Kei — for example, understanding when a component re-renders, and how you figured it out.]",
-    },
   },
 ];
 
-// The filter pills on the Projects page
-export const projectFilters = [
-  { id: "all", label: "All" },
-  { id: "react", label: "React" },
-  { id: "html", label: "HTML · CSS · JS" },
-  { id: "team", label: "Team" },
+export const projectCategories = [
+  "All",
+  ...new Set(projects.map((project) => project.category)),
 ];

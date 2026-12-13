@@ -2,22 +2,22 @@ export const socials = [
   {
     id: "email",
     label: "Email",
-    value: "cciligan@student.apc.edu.ph",
-    href: "mailto:cciligan@student.apc.edu.ph",
+    handle: "chylleiligan13@gmail.com",
+    href: "mailto:chylleiligan13@gmail.com",
     icon: "mail",
-  },
-  {
-    id: "github",
-    label: "GitHub",
-    value: "github.com/keiiligan",
-    href: "https://github.com/keiiligan",
-    icon: "github",
   },
   {
     id: "linkedin",
     label: "LinkedIn",
-    value: "[TODO: Kei — add LinkedIn URL]",
+    handle: "linkedin.com/in/chylle-nakeisha-iligan",
     href: "https://www.linkedin.com/in/chylle-nakeisha-iligan/",
     icon: "linkedin",
+  },
+  {
+    id: "github",
+    label: "GitHub",
+    handle: "github.com/keiiligan",
+    href: "https://github.com/keiiligan",
+    icon: "github",
   },
 ];
