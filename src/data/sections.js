@@ -10,9 +10,9 @@ export const sections = {
   about: {
     label: "01 — About",
     title: {
-      before: "Calm by design, ",
-      accent: "careful",
-      after: " in code.",
+      before: "Do it ",
+      accent: "scared",
+      after: " .",
     },
     intro:
       "A quick look at who I am, where I study, and the tools I reach for.",
