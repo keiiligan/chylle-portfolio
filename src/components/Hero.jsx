@@ -109,8 +109,8 @@ function Hero() {
           <img
             src={portrait}
             alt={portraitAlt}
-            width="540"
-            height="508"
+            width="1080"
+            height="1044"
             className="absolute bottom-0 left-1/2 w-[106%] max-w-none -translate-x-1/2 mask-b-from-80%"
           />
 

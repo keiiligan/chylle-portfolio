@@ -28,8 +28,15 @@ export const sections = {
   projects: {
     label: "02 — Selected work",
     title: { before: "Things I've ", accent: "built", after: "." },
+    filterLabel: "Filter projects by category",
+    searchLabel: "Search projects",
     searchPlaceholder: "Search by name or tech…",
     emptyMessage: "No projects match your search. Try another word or filter.",
+    featuredBadge: "Featured",
+    liveLabel: "Visit live site",
+    codeLabel: "View code on GitHub",
+    detailsLabel: "View details",
+    screenshotAlt: "Screenshot of",
   },
   contact: {
     label: "03 — Contact",
