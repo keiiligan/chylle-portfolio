@@ -5,7 +5,7 @@ export const profile = {
   middleName: "Nakeisha",
   lastName: "Iligan",
   nickname: "Kei",
-  role: "IT Student — Front-End & UI/UX",
+  role: "IT Student",
   tagline: "Designing calm interfaces and building them, one leap at a time.",
   bio: "Based in Parañaque, I'm a 2nd-year BSIT student at Asia Pacific College who designs in Figma and builds in React. I like turning messy ideas into websites, whether that means teaching sign language or helping you pick tonight's movie.",
   location: "Parañaque, PH",
